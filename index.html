@@ -1,97 +1,60 @@
----
-layout: default
-title: "Home"
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Krish Sharma</title>
+<meta name="description" content="Engineer in New York, working on AI for invoices, orders and billable hours at Constant Machines and PointOne.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f6f4">
+<link rel="canonical" href="https://krish-shar.github.io/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Krish Sharma"><meta property="og:title" content="Krish Sharma"><meta property="og:description" content="Engineer in New York, working on AI for invoices, orders and billable hours at Constant Machines and PointOne."><meta property="og:url" content="https://krish-shar.github.io/"><meta property="og:image" content="https://krish-shar.github.io/app/share/home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Essays" href="/feed.xml">
+<link rel="apple-touch-icon" href="/app/share/icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0c0d'/%3E%3Ccircle cx='16' cy='16' r='8.500' fill='%23d9dadb'/%3E%3C/svg%3E">
+<link rel="preload" href="/app/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/style.css?v=ddc36cce">
+<link rel="modulepreload" href="/app/app.js?v=22406999">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Krish Sharma","url":"https://krish-shar.github.io/","image":"https://krish-shar.github.io/app/img/krish.webp","jobTitle":"Engineer","worksFor":{"@type":"Organization","name":"PointOne","url":"https://pointone.com/"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Georgia Institute of Technology"},"homeLocation":{"@type":"City","name":"New York"},"sameAs":["https://github.com/krish-shar","https://www.linkedin.com/in/krish-shar","https://devpost.com/Kraken2308"]}</script>
+</head>
+<body data-view="" class="named">
+<header id="bar"><a class="me" href="/">Krish Sharma</a><nav id="menu" aria-label="Sections"><a href="/constant-machines/" aria-label="Constant Machines">Constant<i> Machines</i></a><a href="/pointone/">PointOne</a><a href="/lab/">Lab</a><a href="/essays/">Essays</a><a href="/about/">About</a></nav></header>
+<div id="lander"><section class="scene on" aria-label="Krish Sharma" style="--em:5.18;--phone:2.99"><h1 class="huge">Krish Sharma</h1><div class="foot"><p>Engineer in New York. I work on AI for invoices, orders and billable hours, at <a href="/constant-machines/">Constant Machines</a> and <a href="/pointone/">PointOne</a>.</p><div class="acts"></div></div></section></div>
 
-<div class="container py-5">
-  <div class="row">
-    <div class="col-md-10 offset-md-1">
-      <!-- Resume Header with CV Link -->
-      <div class="text-center mb-5">
-        <h1 class="display-5 mb-3">Krish Sharma</h1>
-        <p class="text-center lead mb-1">CS @ Georgia Tech • AI & Modeling/Simulation • FinTech</p>
-        <p class="text-center">Currently on a 7‑hackathon win streak.</p>
-        <div class="d-flex flex-column flex-md-row flex-wrap justify-content-center gap-3">
-          <a class="pill text-decoration-none" href="tel:470-350-2122"><svg class="icon" width="16" height="16"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#phone"></use></svg>470-350-2122</a>
-          <a class="pill text-decoration-none" href="mailto:ks@gatech.edu"><svg class="icon" width="16" height="16"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#envelope"></use></svg>ks@gatech.edu</a>
-          <a class="pill text-decoration-none" href="https://linkedin.com/in/krish-shar/" target="_blank" rel="noopener"><svg class="icon" width="16" height="16"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#linkedin"></use></svg>linkedin.com/in/krish-shar/</a>
-          <a class="pill text-decoration-none" href="https://github.com/krish-shar" target="_blank" rel="noopener"><svg class="icon" width="16" height="16"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#github"></use></svg>github.com/krish-shar</a>
-        </div>
-        <div class="mt-3">
-          <a href="/cv" class="btn btn-primary">
-            View Resume
-          </a>
-          <a href="/projects" class="btn btn-outline-primary ms-2">
-            Explore Projects
-          </a>
-        </div>
+<main id="home" hidden>
+  <section id="constant" class="paper view" aria-label="Constant Machines"></section>
+  <section id="pointone" class="paper view" aria-label="PointOne"></section>
+
+  <section id="lab" class="paper view" aria-label="Lab">
+    <div id="tabs" role="tablist" aria-label="Kinds"><button role="tab" id="tab-games" data-wall="games" aria-controls="games">Games</button><button role="tab" id="tab-minds" data-wall="minds" aria-controls="minds">AI</button><button role="tab" id="tab-sims" data-wall="sims" aria-controls="sims">Simulations</button></div>
+    <div class="wall" id="games" role="tabpanel" aria-labelledby="tab-games"><article class="tile big"><div class="pic"><div id="arena" tabindex="-1">
+      <canvas id="world" aria-hidden="true"></canvas>
+      <div id="hud" hidden>
+        <div class="gauge"><b id="above">0.0</b><span>meters above the water</span></div>
+        <div class="ctl"><button id="sound" aria-pressed="false">Sound off</button><button id="again">Restart</button><button id="leave">Leave</button></div>
+        <p id="hint"></p>
+        <div id="stick" hidden><i></i></div>
+        <div id="marks" hidden><span>Start</span><span>Water</span><span>Gradient descent stops here</span></div>
+        <div id="end" hidden aria-live="polite"><h3 id="endh"></h3><p id="endp"></p><div class="go"><button class="solid" id="map">See both paths</button><button id="next">New desert</button></div></div>
       </div>
+    </div></div><h3><a id="play" href="/lab/desert/">Desert</a></h3><p>There’s water out there somewhere.</p></article></div>
+    <div class="wall" id="minds" role="tabpanel" aria-labelledby="tab-minds" hidden></div>
+    <div class="wall" id="sims" role="tabpanel" aria-labelledby="tab-sims" hidden></div>
+  </section>
 
-      <!-- Bio Section -->
-      <section class="mb-5">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="card border-0 shadow-sm">
-              <div class="card-body p-4">
-                <h2 class="h4 mb-3">About Me</h2>
-                <p>
-                  I'm a CS major at Georgia Tech with a financial technology minor, concentrating in Artificial Intelligence and Modeling & Simulation. I build fast, iterate faster, and care deeply about shipping systems that work in the wild. What drives me is the gap between theoretical perfection and real-world chaos, I've learned that the most elegant algorithms mean nothing if they can't handle unexpected data, network failures, or user behavior that breaks your assumptions. Recent work spans agentic AI, graph neural networks, and full‑stack platforms deployed to cloud infrastructure. I value clear thinking, clean interfaces, and measurable impact—whether that's in a startup, at a hackathon, or on a research team. My 7-hackathon win streak isn't just about speed; it's about building solutions that actually solve problems people face, not just impressive demos.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+  <section id="essays" class="paper view" aria-label="Essays"></section>
+  <section id="about" class="paper view" aria-label="About"></section>
+  <a id="onward" class="paper" href="/pointone/"></a>
+</main>
 
-      <!-- LeetCode Achievement Section -->
-      <section class="mb-5">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="card border-0 shadow-sm">
-              <div class="card-body p-4">
-                <h2 class="h4 mb-3">LeetCode Achievement</h2>
-                <div class="row align-items-center">
-                  <div class="col-md-6">
-                    <p class="mb-3">
-                      Ranked in the top 20,000 on LeetCode, demonstrating strong problem-solving skills and algorithmic thinking. This achievement reflects my dedication to mastering data structures and algorithms—the foundation of efficient software development.
-                    </p>
-                  </div>
-                  <div class="col-md-6 text-center">
-                    <img src="assets/leetcode.png" alt="LeetCode Profile - Rank 19,592" class="img-fluid rounded shadow-sm" style="max-width: 300px;">
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+<article id="post" class="paper" hidden></article>
 
-      <!-- Contact CTA -->
-      <section class="mb-4">
-        <div class="row justify-content-center">
-          <div class="col-lg-10">
-            <div class="card border-0 shadow-sm">
-              <div class="card-body d-flex flex-column flex-md-row align-items-center justify-content-between text-center text-md-start">
-                <div class="mb-3 mb-md-0">
-                  <h2 class="h5 mb-1">Contact</h2>
-                  <p class="mb-0">Email me at <a href="mailto:ks@gatech.edu">ks@gatech.edu</a> or connect on <a href="https://linkedin.com/in/krish-shar/" target="_blank" rel="noopener">LinkedIn</a>.</p>
-                </div>
-                <div class="text-nowrap">
-                  <a class="btn btn-primary me-2 d-inline-flex align-items-center justify-content-center" href="mailto:ks@gatech.edu">
-                    <svg class="icon me-2" width="16" height="16"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#envelope"></use></svg>
-                    Email
-                  </a>
-                  <a class="btn btn-outline-primary d-inline-flex align-items-center justify-content-center" href="https://linkedin.com/in/krish-shar/" target="_blank" rel="noopener">
-                    <svg class="icon me-2" width="16" height="16"><use xlink:href="{{ "/assets/fontawesome/icons.svg" | relative_url }}#linkedin"></use></svg>
-                    LinkedIn
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      
-    </div>
-  </div>
+<div id="room" role="dialog" aria-modal="true" hidden>
+  <canvas id="floor" tabindex="0" role="img"></canvas>
+  <div class="gauge"><b></b><span></span></div>
+  <div class="ctl"><button id="extra" hidden></button><button id="extra2" hidden></button><button id="redo">Restart</button><button id="exit">Leave</button></div>
+  <p class="say" role="status"></p>
 </div>
+
+<script type="module" src="/app/app.js?v=22406999"></script>
+</body>
+</html>

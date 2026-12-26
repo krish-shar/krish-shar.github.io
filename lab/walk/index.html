@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Learning to walk, Krish Sharma</title>
+<meta name="description" content="One body, before and after practice. One of the pieces in Krish Sharma’s Lab.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f6f4">
+<link rel="canonical" href="https://krish-shar.github.io/lab/walk/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Krish Sharma"><meta property="og:title" content="Learning to walk"><meta property="og:description" content="One body, before and after practice. One of the pieces in Krish Sharma’s Lab."><meta property="og:url" content="https://krish-shar.github.io/lab/walk/"><meta property="og:image" content="https://krish-shar.github.io/app/share/lab.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/atom+xml" title="Essays" href="/feed.xml">
+<link rel="apple-touch-icon" href="/app/share/icon.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0c0d'/%3E%3Ccircle cx='16' cy='16' r='8.500' fill='%23d9dadb'/%3E%3C/svg%3E">
+<link rel="preload" href="/app/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/app/style.css?v=ddc36cce">
+<link rel="modulepreload" href="/app/app.js?v=22406999">
+</head>
+<body data-view="lab">
+<header id="bar"><a class="me" href="/">Krish Sharma</a><nav id="menu" aria-label="Sections"><a href="/constant-machines/" aria-label="Constant Machines">Constant<i> Machines</i></a><a href="/pointone/">PointOne</a><a href="/lab/">Lab</a><a href="/essays/">Essays</a><a href="/about/">About</a></nav></header>
+<div id="lander"><section class="scene on" aria-label="Lab" style="--em:1.67;--phone:1.67"><h1 class="huge"><a href="/lab/">Lab</a></h1><div class="foot"><p>Games, small AI models and simulations. All of them run in the page.</p><div class="acts"><a class="more" href="/lab/">Open the Lab</a></div></div></section></div>
+
+<main id="home">
+  <section id="constant" class="paper view" aria-label="Constant Machines"></section>
+  <section id="pointone" class="paper view" aria-label="PointOne"></section>
+
+  <section id="lab" class="paper view now" aria-label="Lab"><header class="intro"><p>Games, small AI models and simulations. All of them run in the page.</p></header>
+    <div id="tabs" role="tablist" aria-label="Kinds"><button role="tab" id="tab-games" data-wall="games" aria-controls="games">Games</button><button role="tab" id="tab-minds" data-wall="minds" aria-controls="minds">AI</button><button role="tab" id="tab-sims" data-wall="sims" aria-controls="sims">Simulations</button></div>
+    <div class="wall" id="games" role="tabpanel" aria-labelledby="tab-games"><article class="tile big"><div class="pic"><div id="arena" tabindex="-1">
+      <canvas id="world" aria-hidden="true"></canvas>
+      <div id="hud" hidden>
+        <div class="gauge"><b id="above">0.0</b><span>meters above the water</span></div>
+        <div class="ctl"><button id="sound" aria-pressed="false">Sound off</button><button id="again">Restart</button><button id="leave">Leave</button></div>
+        <p id="hint"></p>
+        <div id="stick" hidden><i></i></div>
+        <div id="marks" hidden><span>Start</span><span>Water</span><span>Gradient descent stops here</span></div>
+        <div id="end" hidden aria-live="polite"><h3 id="endh"></h3><p id="endp"></p><div class="go"><button class="solid" id="map">See both paths</button><button id="next">New desert</button></div></div>
+      </div>
+    </div></div><h3><a id="play" href="/lab/desert/">Desert</a></h3><p>There’s water out there somewhere.</p></article></div>
+    <div class="wall" id="minds" role="tabpanel" aria-labelledby="tab-minds" hidden></div>
+    <div class="wall" id="sims" role="tabpanel" aria-labelledby="tab-sims" hidden></div>
+  </section>
+
+  <section id="essays" class="paper view" aria-label="Essays"></section>
+  <section id="about" class="paper view" aria-label="About"></section>
+  <a id="onward" class="paper" href="/pointone/"></a>
+</main>
+
+<article id="post" class="paper" hidden></article>
+
+<div id="room" role="dialog" aria-modal="true" hidden>
+  <canvas id="floor" tabindex="0" role="img"></canvas>
+  <div class="gauge"><b></b><span></span></div>
+  <div class="ctl"><button id="extra" hidden></button><button id="extra2" hidden></button><button id="redo">Restart</button><button id="exit">Leave</button></div>
+  <p class="say" role="status"></p>
+</div>
+
+<script type="module" src="/app/app.js?v=22406999"></script>
+</body>
+</html>
