@@ -1,6 +1,6 @@
 title: "Krish Sharma"
 author: "Krish Sharma"
-description: "Engineer in New York"
+description: "Made with ❤️ by Krish Sharma"
 permalink: /:title/
 lang: "en"
 excerpt_separator: "\n\n\n"
@@ -16,12 +16,14 @@ minimal: false             # use a dark header
 # Menu
 
 navigation:                # accepts {file, title, url, icon, sidebaricon}
-  - {title: "Home", url: "/"}
-  - {title: "About", url: "/about/"}
+  - {file: "index.html", title: "Home"}
+  - {file: "experience.html", title: "Experience"}
+  - {file: "projects.html", title: "Projects"}
+  # - {file: "README.md"}
 
 
 external:                  # shows a footer with social links - for available icons see fontawesome.com/icons
-  - {title: Mail, icon: envelope, url: "mailto:krishsharma2308@gmail.com"}
+  - {title: Mail, icon: envelope, url: "mailto:ks@gatech.edu"}
   - {title: Github, icon: github, url: "https://github.com/krish-shar"}
   - {title: LinkedIn, icon: linkedin, url: "https://linkedin.com/in/krish-shar"}
   # - {title: Subscribe, icon: rss, url: "/feed.xml"}
@@ -32,5 +34,6 @@ comments:
 
 plugins:
  - jekyll-feed
+ - jekyll-sitemap
 
-exclude: [README.md, UNLICENSE.txt, Gemfile, Gemfile.lock, node_modules, vendor]
+exclude: [assets/Krish_Sharma_Resume.pdf, README.md, UNLICENSE.txt, Gemfile, Gemfile.lock, node_modules, vendor]
